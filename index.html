@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Morsed Alam | Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Morsed Alam, a full stack developer building fast, responsive web apps.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <!-- Your custom CSS -->
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="-80px 0px -55% 0px" data-bs-smooth-scroll="true" tabindex="0">
+
+  <!-- ================= NAVBAR ================= -->
+  <nav id="mainNav" class="navbar navbar-expand-lg sticky-top site-nav">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#home" aria-label="Morsed Alam, home">
+        <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#FF5A36"/><path d="M8 29V11l7 11 7-11v18M25 29V11h4l4 18" fill="none" stroke="#16161A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span class="brand-text">Morsed Alam</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu" aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <button id="themeToggle" class="btn btn-outline-theme btn-icon" type="button" aria-label="Switch between light and dark mode">
+            <i class="bi bi-moon-stars" id="themeIcon"></i>
+          </button>
+          <a href="#contact" class="btn btn-accent">Hire me</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- ================= HOME ================= -->
+    <section id="home" class="hero section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <p class="eyebrow">Full stack developer</p>
+            <h1 class="display-4 fw-bold">Hi, I’m Morsed Alam. I build <span class="text-accent">fast, reliable</span> web apps.</h1>
+            <p class="lead text-muted-theme my-4">
+              From pixel-perfect interfaces to the APIs and databases behind them, I take products from idea to launch.
+            </p>
+            <div class="d-flex flex-wrap gap-2">
+              <a href="#projects" class="btn btn-accent btn-lg">View my work</a>
+              <a href="#contact" class="btn btn-outline-theme btn-lg">Contact me</a>
+            </div>
+            <div class="d-flex gap-3 mt-4 social">
+              <a href="https://github.com/morsedalam8981-hash" target="_blank" rel="noopener" aria-label="GitHub"><i class="bi bi-github"></i></a>
+              <a href="https://www.linkedin.com/in/morsed-alam-b615b5428/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+              <a href="mailto:Morsedalam8981@gmail.com" aria-label="Email"><i class="bi bi-envelope"></i></a>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal">
+            <pre class="code-card mb-0" aria-label="Code snippet"><span class="dots"><i></i><i></i><i></i></span><span class="k">const</span> developer = {
+  name: <span class="s">"Morsed Alam"</span>,
+  role: <span class="s">"Full Stack Developer"</span>,
+  stack: [<span class="s">"HTML"</span>, <span class="s">"CSS"</span>, <span class="s">"JavaScript"</span>, <span class="s">"React"</span>, <span class="s">"Node.js"</span>],
+  responsive: <span class="k">true</span>
+};</pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-md-5 col-lg-4 reveal">
+            <div class="avatar" aria-hidden="true"><img src="images/protfolio profile.png" alt="" class="profile"></div>
+          </div>
+          <div class="col-md-7 col-lg-8 reveal">
+            <p class="eyebrow">About me</p>
+            <h2 class="section-title">Design-minded developer, end to end.</h2>
+            <p class="text-muted-theme">
+              I’m Morsed Alam, a full stack developer who cares about how a product looks, feels and performs.
+              I build responsive front ends and the back-end services that power them.
+            </p>
+            <p class="text-muted-theme">
+              I like clean code, clear communication and shipping work that people enjoy using.
+              <br>Saver, Dhaka, Bangladesh. 2 Youre work experience.
+            </p>
+            <div class="d-flex flex-wrap gap-2 mt-3">
+              <a href="#contact" class="btn btn-accent">Let’s talk</a>
+              <!-- Put your CV file in the project folder and update the link -->
+              <a href="#" class="btn btn-outline-theme"><i class="bi bi-download me-2"></i>Download CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="eyebrow">Skills</p>
+        <h2 class="section-title">What I work with</h2>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 skill-card">
+              <div class="card-body">
+                <i class="bi bi-window-stack skill-icon"></i>
+                <h3 class="h5">Front end</h3>
+                <div class="chips"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span><span>React</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 skill-card">
+              <div class="card-body">
+                <i class="bi bi-hdd-rack skill-icon"></i>
+                <h3 class="h5">Back end</h3>
+                <div class="chips"><span>Node.js</span><span>Express</span><span>REST APIs</span><span>Authentication</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 skill-card">
+              <div class="card-body">
+                <i class="bi bi-database skill-icon"></i>
+                <h3 class="h5">Databases</h3>
+                <div class="chips"><span>MongoDB</span><span>MySQL</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6 col-lg-3 reveal">
+            <div class="card h-100 skill-card">
+              <div class="card-body">
+                <i class="bi bi-tools skill-icon"></i>
+                <h3 class="h5">Tools</h3>
+                <div class="chips"><span>Git &amp; GitHub</span><span>Figma</span><span>Photoshop</span><span>VS Code</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <p class="eyebrow">Projects</p>
+        <h2 class="section-title">Selected work</h2>
+        <div class="row g-4 g-xl-5">
+          <!-- Lion Shopping -->
+          <div class="col-lg-6 reveal">
+            <article class="project">
+              <div class="mockup mockup-lion">
+                <div class="browser">
+                  <div class="browser-bar"><span></span><span></span><span></span><div class="url">lion-shopping/index.html</div></div>
+                  <img src="images/lion.webp" class="browser-img" alt="Lion Shopping home page: All In One Shop hero with a pinstripe hat" width="1000" height="625" loading="lazy">
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-num">01</span>
+                <h3 class="h4">Lion Shopping</h3>
+                <p class="text-muted-theme">An online shopping experience with bold product visuals, product listings, cart and a simple checkout flow.</p>
+                <div class="chips mb-4"><span>E-commerce</span><span>Full stack</span><span>Responsive</span></div>
+                <!-- Replace the link below with your GitHub repository -->
+                <a href="https://morsedalam8981-hash.github.io/Lion-shopping/" target="_blank" rel="noopener" class="btn btn-accent"><i class="bi bi-github me-2"></i>View on GitHub <i class="bi bi-arrow-up-right ms-1"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Lucid Landing -->
+          <div class="col-lg-6 reveal">
+            <article class="project">
+              <div class="mockup mockup-lucid">
+                <div class="browser">
+                  <div class="browser-bar"><span></span><span></span><span></span><div class="url">lucid-landing/index.html</div></div>
+                  <img src="images/lucid.png" class="browser-img" alt="Lucid Landing home page with two phone mockups" width="1000" height="625" loading="lazy">
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-num">02</span>
+                <h3 class="h4">Lucid Landing</h3>
+                <p class="text-muted-theme">A clean, conversion-focused landing page with a dark hero, clear calls to action and app-style phone mockups.</p>
+                <div class="chips mb-4"><span>Landing page</span><span>Bootstrap</span><span>Responsive</span></div>
+                <!-- Replace the link below with your GitHub repository -->
+                <a href="https://morsedalam8981-hash.github.io/Lucid/" target="_blank" rel="noopener" class="btn btn-accent"><i class="bi bi-github me-2"></i>View on GitHub <i class="bi bi-arrow-up-right ms-1"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Strict Projects -->
+          <div class="col-lg-6 reveal">
+            <article class="project">
+              <div class="mockup mockup-strict">
+                <div class="browser">
+                  <div class="browser-bar"><span></span><span></span><span></span><div class="url">strict-projects/index.html</div></div>
+                  <img src="images/strict-projects.jpg" class="browser-img" alt="Strict home page: responsive theme with a clean and minimal look" width="1000" height="625" loading="lazy">
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-num">03</span>
+                <h3 class="h4">Strict Projects</h3>
+                <p class="text-muted-theme">A responsive theme with a clean, minimal look and tidy structure, built around a full-screen hero and gallery.</p>
+                <div class="chips mb-4"><span>Web theme</span><span>Minimal</span><span>Responsive</span></div>
+                <!-- Replace the link below with your GitHub repository -->
+                <a href="https://morsedalam8981-hash.github.io/strict/" target="_blank" rel="noopener" class="btn btn-accent"><i class="bi bi-github me-2"></i>View on GitHub <i class="bi bi-arrow-up-right ms-1"></i></a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Hostel Management System -->
+          <div class="col-lg-6 reveal">
+            <article class="project">
+              <div class="mockup mockup-hostel">
+                <div class="browser">
+                  <div class="browser-bar"><span></span><span></span><span></span><div class="url">hostel-management/index.html</div></div>
+                  <img src="images/hostel-management.jpg" class="browser-img" alt="Hostel Management System home page: A better hostel life, a little less hassle" width="1000" height="625" loading="lazy">
+                </div>
+              </div>
+              <div class="project-body">
+                <span class="project-num">04</span>
+                <h3 class="h4">Hostel Management System</h3>
+                <p class="text-muted-theme">A complete UI design for a hostel portal: student login, room details, fees, maintenance, attendance and an admin panel.</p>
+                <div class="chips mb-4"><span>UI design</span><span>Student &amp; Admin</span><span>Dashboard</span></div>
+                <!-- Replace the link below with your GitHub repository -->
+                <a href="https://www.figma.com/design/L54FVkwxYyTl9yk5GI8Stt/Hostel-mangement-System?node-id=0-1&t=v3RAlra24esfV4Zv-1" target="_blank" rel="noopener" class="btn btn-accent"><i class="bi bi-github me-2"></i>View on GitHub <i class="bi bi-arrow-up-right ms-1"></i></a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TESTIMONIALS ================= -->
+    <section id="testimonials" class="section">
+      <div class="container">
+        <p class="eyebrow">Testimonials</p>
+        <h2 class="section-title">Kind words</h2>
+        <div class="row justify-content-center">
+          <div class="col-lg-8 reveal">
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+              <div class="carousel-indicators">
+                <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Testimonial 1"></button>
+                <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1" aria-label="Testimonial 2"></button>
+                <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2" aria-label="Testimonial 3"></button>
+              </div>
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <figure class="testimonial card">
+                    <blockquote class="mb-3">"Excellent work! The e-commerce website looks modern, user-friendly, and responsive. The shopping experience is smooth and professional."</blockquote>
+                    <figcaption><strong>Ahmed Rahman</strong><br><small class="text-muted-theme">Founder, Lion Shopping</small></figcaption>
+                  </figure>
+                </div>
+                <div class="carousel-item">
+                  <figure class="testimonial card">
+                    <blockquote class="mb-3">"Great design and attention to detail. The website is clean, responsive, and works perfectly across different devices. Highly recommended!"</blockquote>
+                    <figcaption><strong>Sakib Hasan</strong><br><small class="text-muted-theme">CEO, STRICT Solutions</small></figcaption>
+                  </figure>
+                </div>
+                <div class="carousel-item">
+                  <figure class="testimonial card">
+                    <blockquote class="mb-3">"Very professional work! The design is attractive, navigation is smooth, and the overall user experience is impressive."</blockquote>
+                    <figcaption><strong>Tanvir Ahmed</strong><br><small class="text-muted-theme">Managing Director, Digital Creation</small></figcaption>
+                  </figure>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-5 reveal">
+            <p class="eyebrow">Contact</p>
+            <h2 class="section-title">Let’s build something together.</h2>
+            <p class="text-muted-theme">Have a project in mind or want to work together? Send a message and I’ll reply soon.</p>
+            <ul class="list-unstyled contact-list">
+              <li><i class="bi bi-envelope"></i>Morsedalam8981@gmail.com</li>
+              <li><i class="bi bi-telephone"></i>+880 1608-240739</li>
+              <li><i class="bi bi-geo-alt"></i>Dhaka, Bangladesh</li>
+            </ul>
+          </div>
+          <div class="col-lg-7 reveal">
+            <form id="contactForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="name" autocomplete="name" required>
+                  <div class="invalid-feedback">Please enter your name.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" autocomplete="email" required>
+                  <div class="invalid-feedback">Please enter a valid email.</div>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control" id="message" rows="5" required></textarea>
+                  <div class="invalid-feedback">Please write a message.</div>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-accent btn-lg">Send message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between gap-2">
+      <span>© <span id="year">2026</span> Morsed Alam. All rights reserved.</span>
+      <span>Full Stack Developer</span>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="toTop" class="btn btn-accent btn-icon to-top" type="button" aria-label="Back to top"><i class="bi bi-arrow-up"></i></button>
+
+  <!-- Bootstrap 5.3 JS bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Your custom JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
