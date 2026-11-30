@@ -52,7 +52,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outlin
 .cv-avatar img{
   height: 200px;
   width: 200px;
-  background: white;
+ 
   border-radius: 50%;
 }
 .side-title {
