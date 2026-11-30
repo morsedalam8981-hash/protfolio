@@ -1,123 +1,14 @@
-/* =========================================================
-   Morsed Alam – CV page
-   Screen: paper on a soft backdrop.  Print: clean A4.
-   ========================================================= */
-
-:root {
-  --accent: #FF5A36;
-  --ink: #16161A;
-  --muted: #55535A;
-  --line: #E4E0D6;
-  --side: #16161A;
-}
-
-body {
-  background: #E9E6DF;
-  color: var(--ink);
-  font-family: 'Inter', system-ui, sans-serif;
-  font-size: .93rem;
-  line-height: 1.55;
-}
-h1, h2, h3 { font-family: 'Space Grotesk', system-ui, sans-serif; }
-
-.btn-accent { background: var(--accent); border-color: var(--accent); color: var(--ink); border-radius: 999px; font-weight: 500; }
-.btn-accent:hover { background: #ff7556; border-color: #ff7556; color: var(--ink); }
-.btn-outline-dark { border-radius: 999px; }
-a:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
-
-.cv-toolbar { background: #fff; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
-
-/* ---------- Sheet ---------- */
-.cv-sheet {
-  width: 100%;
-  max-width: 210mm;
-  min-height: 297mm;
-  margin: 28px auto 48px;
-  background: #fff;
-  box-shadow: 0 18px 50px rgba(0, 0, 0, .15);
-  overflow: hidden;
-}
-
-/* ---------- Sidebar ---------- */
-.cv-side { background: var(--side); color: #F2EFE8; padding: 36px 26px; }
-.cv-avatar {
-  width: 200px; height: 200px;
-  margin: 0 auto 28px;
-  border-radius: 50%;
-  border: 3px solid var(--accent);
-  display: flex; align-items: center; justify-content: center;
-  font: 700 2.6rem 'Space Grotesk', sans-serif;
-  color: var(--accent);
-}
-.cv-avatar img{
-  height: 200px;
-  width: 200px;
- 
-  border-radius: 50%;
-}
-.side-title {
-  font-size: .85rem;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  color: var(--accent);
-  margin: 26px 0 12px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid rgba(255, 255, 255, .15);
-}
-.side-sub { font: 500 .8rem 'Inter', sans-serif; color: #A6A3AB; margin: 12px 0 6px; }
-.side-list li { display: flex; gap: 10px; margin-bottom: 9px; font-size: .84rem; word-break: break-word; }
-.side-list i { color: var(--accent); margin-top: 3px; }
-.side-list.plain li { display: block; }
-.side-chips { display: flex; flex-wrap: wrap; gap: 6px; }
-.side-chips span {
-  border: 1px solid rgba(255, 255, 255, .25);
-  border-radius: 999px;
-  padding: 1px 10px;
-  font-size: .78rem;
-}
-
-/* ---------- Main column ---------- */
-.cv-main { padding: 36px 36px 28px; }
-.cv-head { margin-bottom: 22px; padding-bottom: 18px; border-bottom: 3px solid var(--accent); }
-.cv-head h1 { font-size: 2.5rem; font-weight: 700; margin: 0; line-height: 1.05; }
-.cv-role { color: var(--muted); font-size: 1.1rem; font-weight: 500; margin: 6px 0 0; }
-
-.cv-block { margin-bottom: 22px; }
-.cv-title {
-  font-size: .9rem;
-  letter-spacing: .14em;
-  text-transform: uppercase;
-  margin: 0 0 12px;
-  display: flex; align-items: center; gap: 10px;
-}
-.cv-title::after { content: ""; flex: 1; height: 1px; background: var(--line); }
-
-.cv-item { margin-bottom: 14px; break-inside: avoid; page-break-inside: avoid; }
-.cv-item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
-.cv-item h3 { font-size: 1.02rem; font-weight: 700; margin: 0; }
-.cv-date { color: var(--muted); font-size: .8rem; white-space: nowrap; }
-.cv-org { color: var(--muted); font-weight: 500; margin: 0 0 4px; }
-.cv-item p { margin: 2px 0; }
-.cv-item ul, .cv-block ul { padding-left: 1.1rem; margin: 4px 0 0; }
-.cv-link { color: var(--muted); font-size: .8rem; }
-.cv-link i { margin-right: 6px; color: var(--ink); }
-.cv-foot { margin: 24px 0 0; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: .78rem; text-align: center; }
-
-/* ---------- Phones ---------- */
-@media (max-width: 767.98px) {
-  .cv-sheet { margin: 0; min-height: 0; box-shadow: none; }
-  .cv-side, .cv-main { padding: 28px 22px; }
-  .cv-head h1 { font-size: 2rem; }
-}
-
-/* ---------- Print / Save as PDF ---------- */
-@page { size: A4; margin: 0; }
-@media print {
-  html, body { background: #fff !important; }
-  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .no-print { display: none !important; }
-  .cv-sheet { margin: 0; max-width: none; width: 210mm; min-height: 297mm; box-shadow: none; }
-  .cv-sheet .row { display: flex; flex-wrap: nowrap; }
-  .cv-side { flex: 0 0 33.3333%; max-width: 33.3333%; }
-  .cv-main { flex: 0 0 66.6667%; max-width: 66.6667%; }
-}
+  .cv-avatar {
+    width: 200px; height: 200px;
+    margin: 0 auto 28px;
+    border-radius: 50%;
+    border: 3px solid var(--accent);
+    overflow: hidden;
+  }
+  .cv-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
